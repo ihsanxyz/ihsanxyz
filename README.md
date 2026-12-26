@@ -1,7 +1,7 @@
 ## Hi there 👋
 
 # 💫 About Me:
-As a 7th semester student majoring in Informatics Engineering at the Indonesian Technology College Tanjung Pinang, I have a great interest in technology and always want to follow the latest developments in the world.
+I'm an Informatics Engineering graduate from Sekolah Tinggi Teknologi Indonesia Tanjungpinang (2026), with a strong interest in Information Technology, software development, computer networking, and Internet of Things (IoT). Passionate about learning new technologies, developing practical solutions, and continuously improving my technical skills.
 
 
 ## 🌐 Socials:
