@@ -16,15 +16,22 @@ I'm an Informatics Engineering graduate from Sekolah Tinggi Teknologi Indonesia 
 
 ---
 [![](https://visitcount.itsvg.in/api?id=ihsanxyz&icon=6&color=4)](https://visitcount.itsvg.in)
-<!-- snake graph -->
-<div align="center">
+
+## 🐍 Contribution Snake
+
+<p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github.com/fatkhurrhn/fatkhurrhn/blob/main/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light), (prefers-color-scheme: no-preference)" srcset="https://github.com/fatkhurrhn/fatkhurrhn/blob/main/github-contribution-grid-snake.svg" />
-    <img src="https://github.com/fatkhurrhn/fatkhurrhn/blob/main/github-contribution-grid-snake.svg" alt="github-snake" />
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/ihsanxyz/ihsanxyz/output/github-contribution-grid-snake-dark.svg"
+    />
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/ihsanxyz/ihsanxyz/output/github-contribution-grid-snake.svg"
+    />
+    <img
+      alt="GitHub Contribution Snake"
+      src="https://raw.githubusercontent.com/ihsanxyz/ihsanxyz/output/github-contribution-grid-snake.svg"
+    />
   </picture>
-<!-- <h4> _generated with [Platane/snk](https://platane.me/snk/)_</h4> -->
-</div>
-<br>
-<div align="left">
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+</p>
